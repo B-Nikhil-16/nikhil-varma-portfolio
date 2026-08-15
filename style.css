@@ -1,0 +1,52 @@
+.skills-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 25px;
+}
+
+.skill-badge {
+  padding: 10px 18px;
+  border-radius: 50px;
+  font-size: 1rem;
+  font-weight: 600;
+  color: white;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.skill-badge:hover {
+  transform: translateY(-3px);
+}
+
+.html {
+  background-color: #e34f26;
+}
+
+.css {
+  background-color: #1572b6;
+}
+
+.bootstrap {
+  background-color: #7952b3;
+}
+
+.javascript {
+  background-color: #f7df1e;
+  color: #111;
+}
+
+.python {
+  background-color: #3776ab;
+}
+
+.wordpress {
+  background-color: #21759b;
+}
+
+.figma {
+  background-color: #a259ff;
+}
+
+.github {
+  background-color: #24292f;
+}
